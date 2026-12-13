@@ -1,3 +1,4 @@
+![RetailBreach cover](images/RetailBreach_Cover.png)
 # RetailBreach Lab Write-up
 
 ## Scenario
